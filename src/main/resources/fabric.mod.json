@@ -6,6 +6,7 @@
   "description": "Stops the Warden and sculk shriekers from giving players the Darkness effect.",
   "authors": ["MuffinTime"],
   "license": "MIT",
+  "icon": "assets/nodarkness/icon.png",
   "environment": "*",
   "mixins": ["nodarkness.mixins.json"],
   "depends": { "fabricloader": ">=0.20.0", "minecraft": "26.4" }

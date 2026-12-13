@@ -1,3 +1,5 @@
+<img src="src/main/resources/assets/nodarkness/icon.png" width="128" alt="No Darkness logo">
+
 # No Darkness
 
 A small Fabric mod for Minecraft 26.4 that removes the **Darkness** effect.
