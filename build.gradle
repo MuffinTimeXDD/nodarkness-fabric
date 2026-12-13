@@ -47,3 +47,6 @@ loom {
         }
     }
 }
+
+// MIT needs the license text inside every copy
+jar { from("LICENSE") }

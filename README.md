@@ -40,6 +40,6 @@ The jar ends up in `build/libs/`.
 
 ## License
 
-CC0 1.0: free to use, change and share, no credit needed.
+MIT: free to use, change, share and include in modpacks, as long as the [LICENSE](LICENSE) file with the copyright notice stays with it.
 
 Made by MuffinTime.
