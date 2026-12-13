@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "nodarkness-gametest",
+  "version": "1",
+  "environment": "*",
+  "entrypoints": { "fabric-client-gametest": ["com.nodarkness.gametest.NoDarknessClientGameTest"] },
+  "depends": { "nodarkness": "*" }
+}
